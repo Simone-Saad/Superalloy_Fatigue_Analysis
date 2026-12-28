@@ -208,7 +208,7 @@ The `exercises/` directory contains the course evidence for:
 - Exercise 7 — Tests with Python/Matplotlib and Tableau.
 - Exercise 11 — Accessibility review of the seven chart pairs.
 
-The main project PDF is `SuperAlloy_for_Jet_Engine (Initial Draft)`. We will replace draft files with final versions.
+The main project PDF is `SuperAlloy_for_Jet_Engine`. We will replace draft files with final versions.
 
 ## 12. Generative AI use
 
