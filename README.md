@@ -50,8 +50,6 @@ Do not overwrite the original workbook. Restore it from the Zenodo record if nec
 ## 4. Repository structure
 
 ```text
-
-```text
 Superalloy_Fatigue_Analysis/
 │
 ├── README.md
