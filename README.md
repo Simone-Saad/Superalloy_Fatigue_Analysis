@@ -212,7 +212,7 @@ The main project PDF is `SuperAlloy_for_Jet_Engine (Initial Draft)`. We will rep
 
 ## 12. Generative AI use
 
-The project follows the course's Module 2 Learning Agreement across Find, Clean, Analyze, Visualize, and Present. AI-assisted work must be declared accurately in Appendix A. Code, transformations, statistical outputs, interpretations, and visualisations must be independently checked by the author. Numerical results must be reproducible from the project data and scripts.
+The project follows the course's Learning Agreement across Find, Clean, Analyze, Visualize, and Present. AI-assisted work must be declared accurately in Appendix A. Code, transformations, statistical outputs, interpretations, and visualisations must be independently checked by the author. Numerical results must be reproducible from the project data and scripts.
 
 This README does not replace the required AI-use appendix or the preservation of complete AI conversations. Add actual conversation links or exports, and disclose any Restricted use with the required explanation.
 
