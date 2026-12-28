@@ -55,7 +55,7 @@ Superalloy_Fatigue_Analysis/
 ├── LICENSE
 ├── .gitignore
 ├── requirements.txt
-├── Jet_Engine_Project_Work_Module2.pdf
+├── SuperAlloy_for_Jet_Engine (Initial Draft).pdf
 ├── data/
 │   ├── raw/
 │   │   ├── superalloy_fatigue_raw.xlsx
