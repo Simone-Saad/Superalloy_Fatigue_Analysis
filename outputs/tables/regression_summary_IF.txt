@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:     log10_fatigue_life   R-squared:                       0.783
+Model:                            OLS   Adj. R-squared:                  0.779
+Method:                 Least Squares   F-statistic:                     206.9
+Date:                Fri, 25 Dec 2026   Prob (F-statistic):           3.84e-77
+Time:                        12:11:48   Log-Likelihood:                -133.62
+No. Observations:                 249   AIC:                             277.2
+Df Residuals:                     244   BIC:                             294.8
+Df Model:                           4                                         
+Covariance Type:                  HC3                                         
+========================================================================================
+                           coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept                4.4681      0.173     25.831      0.000       4.127       4.809
+is_sx                    0.3188      0.070      4.571      0.000       0.181       0.456
+log10_strain_range      -3.8457      0.180    -21.377      0.000      -4.200      -3.491
+temperature_max_100c    -0.1308      0.019     -6.901      0.000      -0.168      -0.093
+log10_dwell_plus_one    -0.7476      0.094     -7.917      0.000      -0.934      -0.562
+==============================================================================
+Omnibus:                        4.465   Durbin-Watson:                   1.117
+Prob(Omnibus):                  0.107   Jarque-Bera (JB):                5.810
+Skew:                          -0.045   Prob(JB):                       0.0547
+Kurtosis:                       3.743   Cond. No.                         62.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

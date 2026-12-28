@@ -1,0 +1,7 @@
+﻿fatigue_category,crystal_structure,observations,unique_materials,unique_references,minimum_temperature,maximum_temperature,minimum_strain,maximum_strain
+IF,DS,78,3,8,22,1038,0.5,4.0
+IF,SX,171,13,13,22,1100,0.303,3.0
+TMF-IP,DS,39,2,6,750,1038,0.7,1.5
+TMF-IP,SX,17,4,5,850,1050,0.7,2.0
+TMF-OP,DS,52,2,8,750,950,0.5,1.5
+TMF-OP,SX,82,8,14,850,1050,0.5,2.0

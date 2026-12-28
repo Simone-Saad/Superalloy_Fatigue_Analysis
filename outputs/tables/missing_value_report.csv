@@ -1,0 +1,31 @@
+﻿Column,Data_Type,Total_Records,Non_Missing,Missing_Count,Missing_Percentage
+Runout?,str,451,5,446,98.89
+Force Ratio,float64,451,7,444,98.45
+Stress at End of Dwell (MPa).1,float64,451,8,443,98.23
+Stress at End of Dwell (MPa),float64,451,9,442,98.0
+Dwell Time in Tension (min),float64,451,48,403,89.36
+"Stress, max (MPa)",float64,451,77,374,82.93
+"Stress, min (MPa)",float64,451,77,374,82.93
+Dwell Time in Compression (min),float64,451,112,339,75.17
+Strain Rate (1/s) during ramps,object,451,146,305,67.63
+Other Notes,str,451,147,304,67.41
+Dwell Type,str,451,151,300,66.52
+Special Notes,str,451,155,296,65.63
+TMF Cycle Type,str,451,191,260,57.65
+Failure Criterion,str,451,431,20,4.43
+Strain Ratio,object,451,444,7,1.55
+Log(10) (Cycles to Failure),float64,451,450,1,0.22
+"Temperature, max (°C)",int64,451,451,0,0.0
+"Temperature, min (°C)",int64,451,451,0,0.0
+Mech. Strain Range (%),float64,451,451,0,0.0
+Test Type,str,451,451,0,0.0
+Loading Direction,str,451,451,0,0.0
+Control Mode,str,451,451,0,0.0
+Slide # (v5),object,451,451,0,0.0
+Material,str,451,451,0,0.0
+SX or DS?,str,451,451,0,0.0
+Temperature-strain phase factor.1,float64,451,451,0,0.0
+Temperature-strain phase factor,int64,451,451,0,0.0
+Cyclic Frequency (Hz) including time holds,float64,451,451,0,0.0
+Cycles to Failure,object,451,451,0,0.0
+Reference,str,451,451,0,0.0

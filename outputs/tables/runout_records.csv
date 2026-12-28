@@ -1,0 +1,6 @@
+﻿Excel_Row,Material,SX or DS?,Control Mode,Test Type,Cycles to Failure,Runout?
+153,"CMSX-7, no Re",SX,strain-controlled,IF,1062899,Runout
+161,"CMSX-7, no Re",SX,strain-controlled,IF,1789193,Runout
+176,"CMSX-8, low Re",SX,strain-controlled,IF,997335,Runout
+181,"CMSX-8, low Re",SX,strain-controlled,IF,1261279,Runout
+398,René 80H,DS,force-controlled,IF,10000000,Runout

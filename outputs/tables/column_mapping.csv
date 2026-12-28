@@ -1,0 +1,31 @@
+﻿Original_Column,Standardized_Column
+Slide # (v5),slide_number
+Material,material
+SX or DS?,crystal_structure
+Loading Direction,loading_direction
+Special Notes,special_notes
+Control Mode,control_mode
+Test Type,test_type
+TMF Cycle Type,tmf_cycle_type
+Dwell Type,dwell_type
+Temperature-strain phase factor,temperature_strain_phase_factor
+Temperature-strain phase factor.1,scaled_phase_factor
+"Temperature, max (°C)",temperature_max_c
+"Temperature, min (°C)",temperature_min_c
+Mech. Strain Range (%),mechanical_strain_range_pct
+"Stress, max (MPa)",stress_max_mpa
+"Stress, min (MPa)",stress_min_mpa
+Strain Ratio,strain_ratio
+Force Ratio,force_ratio
+Strain Rate (1/s) during ramps,strain_rate_per_s
+Cyclic Frequency (Hz) including time holds,cyclic_frequency_hz
+Dwell Time in Tension (min),tensile_dwell_min
+Stress at End of Dwell (MPa),tensile_end_stress_mpa
+Dwell Time in Compression (min),compressive_dwell_min
+Stress at End of Dwell (MPa).1,compressive_end_stress_mpa
+Cycles to Failure,cycles_to_failure
+Log(10) (Cycles to Failure),log10_cycles_to_failure
+Runout?,runout
+Failure Criterion,failure_criterion
+Other Notes,other_notes
+Reference,reference

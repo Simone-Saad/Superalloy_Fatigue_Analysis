@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:     log10_fatigue_life   R-squared:                       0.887
+Model:                            OLS   Adj. R-squared:                  0.876
+Method:                 Least Squares   F-statistic:                     92.65
+Date:                Fri, 25 Dec 2026   Prob (F-statistic):           4.54e-24
+Time:                        12:11:48   Log-Likelihood:                 7.5566
+No. Observations:                  56   AIC:                            -3.113
+Df Residuals:                      50   BIC:                             9.039
+Df Model:                           5                                         
+Covariance Type:                  HC3                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                  8.3839      0.549     15.275      0.000       7.281       9.486
+is_sx                      0.3256      0.075      4.341      0.000       0.175       0.476
+log10_strain_range        -6.5768      0.467    -14.073      0.000      -7.515      -5.638
+temperature_max_100c      -0.5197      0.065     -8.002      0.000      -0.650      -0.389
+log10_dwell_plus_one      -0.5090      0.061     -8.330      0.000      -0.632      -0.386
+temperature_range_100c    -0.1233      0.021     -6.011      0.000      -0.164      -0.082
+==============================================================================
+Omnibus:                        1.154   Durbin-Watson:                   1.718
+Prob(Omnibus):                  0.562   Jarque-Bera (JB):                0.985
+Skew:                          -0.319   Prob(JB):                        0.611
+Kurtosis:                       2.878   Cond. No.                         193.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
