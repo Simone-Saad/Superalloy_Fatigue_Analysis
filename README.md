@@ -50,21 +50,27 @@ Do not overwrite the original workbook. Restore it from the Zenodo record if nec
 ## 4. Repository structure
 
 ```text
+
+```text
 Superalloy_Fatigue_Analysis/
+│
 ├── README.md
 ├── LICENSE
 ├── .gitignore
 ├── requirements.txt
 ├── SuperAlloy_for_Jet_Engine (Initial Draft).pdf
+│
 ├── data/
 │   ├── raw/
 │   │   ├── superalloy_fatigue_raw.xlsx
 │   │   └── zenodo_metadata.json
+│   │
 │   └── processed/
 │       ├── analysis_ready.csv
 │       ├── complete_cleaned.csv
 │       ├── excluded_primary.csv
 │       └── primary_analysis.csv
+│
 ├── scripts/
 │   ├── 01_environment_check.py
 │   ├── 02_import_data.py
@@ -75,22 +81,28 @@ Superalloy_Fatigue_Analysis/
 │   ├── 07_exploratory_analysis.py
 │   ├── 08_statistical_analysis.py
 │   └── 09_matplotlib_visualizations.py
+│
 ├── outputs/
 │   ├── figures/
 │   └── tables/
+│
 ├── tableau/
-│   ├── T.Figure 1.webp
-│   ├── T.Figure 2.webp
-│   ├── T.Figure 3.webp
-│   ├── T.Figure 4.webp
-│   ├── T.Figure 5.webp
-│   ├── T.Figure 6.webp
-│   └── T.Figure 7.webp
-└── exercises/
-    ├── Exercise_01.pdf
-    ├── Exercise_04.pdf
-    ├── Exercise_07.pdf
-    └── Exercise_11.pdf
+│   └── Seven Tableau visualizations
+│
+├── exercises/
+│   ├── Exercise_01.pdf
+│   ├── Exercise_04.pdf
+│   ├── Exercise_07.pdf
+│   └── Exercise_11.pdf
+│
+└── ai-conversations/
+    ├── Find.txt
+    ├── Clean.txt
+    ├── Analyze.txt
+    ├── Visualize.txt
+    └── Present.txt
+```
+
 ```
 
 `outputs/figures/` contains the seven original Python figures. `outputs/tables/` contains the original analytical tables and reports. Retain the actual filenames produced by the scripts; this README does not rename output files.
