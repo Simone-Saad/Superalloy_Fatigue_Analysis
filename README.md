@@ -88,10 +88,9 @@ Superalloy_Fatigue_Analysis/
 │   └── T.Figure 7.webp
 └── exercises/
     ├── Exercise_01.pdf
-    ├── exercise_04_data_quality_and_cleaning.md
-    ├── Jet_Engine_Exercise_04_Revised.pdf
-    ├── Jet_Engine_Exercise_07_All_Visualizations.pdf
-    └── Jet_Engine_Exercise_11_Rechecked.pdf
+    ├── Exercise_04.pdf
+    ├── Exercise_07.pdf
+    └── Exercise_11.pdf
 ```
 
 `outputs/figures/` contains the seven original Python figures. `outputs/tables/` contains the original analytical tables and reports. Retain the actual filenames produced by the scripts; this README does not rename output files.
