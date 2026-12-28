@@ -109,18 +109,21 @@ Superalloy_Fatigue_Analysis/
 
 The project uses Python and the packages listed in `requirements.txt`. Install the versions specified there. If versions are not pinned, record the environment used for the final reproducibility check.
 
+
 ## 6. Installation
 
-Clone the repository after publishing it on GitHub:
+Clone the GitHub repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Superalloy_Fatigue_Analysis.git
+git clone https://github.com/Simone-Saad/Superalloy_Fatigue_Analysis.git
 cd Superalloy_Fatigue_Analysis
 ```
 
-Replace `YOUR-USERNAME` with the GitHub account name that owns the repository. Alternatively, download the repository ZIP from GitHub and extract it.
+Alternatively, download the repository using **Code → Download ZIP** on GitHub, extract it, and open the extracted project folder.
 
-Create and activate a virtual environment on Windows:
+### Create and activate a virtual environment
+
+On Windows (Command Prompt):
 
 ```bash
 python -m venv .venv
@@ -134,11 +137,11 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-Install dependencies:
+### Install dependencies
 
 ```bash
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## 7. Run the analysis
