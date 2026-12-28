@@ -103,8 +103,6 @@ Superalloy_Fatigue_Analysis/
     └── Present.txt
 ```
 
-```
-
 `outputs/figures/` contains the seven original Python figures. `outputs/tables/` contains the original analytical tables and reports. Retain the actual filenames produced by the scripts; this README does not rename output files.
 
 ## 5. Requirements
