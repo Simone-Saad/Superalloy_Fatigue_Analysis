@@ -79,13 +79,13 @@ Superalloy_Fatigue_Analysis/
 │   ├── figures/
 │   └── tables/
 ├── tableau/
-│   ├── 1.webp
-│   ├── 2.webp
-│   ├── 3.webp
-│   ├── 4.webp
-│   ├── 5.webp
-│   ├── 6.webp
-│   └── 7.webp
+│   ├── T.Figure 1.webp
+│   ├── T.Figure 2.webp
+│   ├── T.Figure 3.webp
+│   ├── T.Figure 4.webp
+│   ├── T.Figure 5.webp
+│   ├── T.Figure 6.webp
+│   └── T.Figure 7.webp
 └── exercises/
     ├── Exercise_01.pdf
     ├── exercise_04_data_quality_and_cleaning.md
