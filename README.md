@@ -187,13 +187,13 @@ The seven Python/Matplotlib figures are paired with Tableau visualisations:
 
 | Python figure | Tableau image | Subject |
 |---|---|---|
-| Figure 1 | `tableau/T.Figure 4.webp` | Experimental coverage |
-| Figure 2 | `tableau/T.Figure 5.webp` | Fatigue-life distribution |
-| Figure 3 | `tableau/T.Figure 2.webp` | Mechanical strain and fatigue life |
-| Figure 4 | `tableau/T.Figure 3.webp` | Temperature and fatigue life |
-| Figure 5 | `tableau/T.Figure 1.webp` | Median fatigue life by method |
-| Figure 6 | `tableau/T.Figure 6.webp` | Adjusted fatigue-life ratios |
-| Figure 7 | `tableau/T.Figure 7.webp` | Experimental-condition overlap |
+| Figure 1 | `tableau/T.Figure 4.jpg` | Experimental coverage |
+| Figure 2 | `tableau/T.Figure 5.jpg` | Fatigue-life distribution |
+| Figure 3 | `tableau/T.Figure 2.jpg` | Mechanical strain and fatigue life |
+| Figure 4 | `tableau/T.Figure 3.jpg` | Temperature and fatigue life |
+| Figure 5 | `tableau/T.Figure 1.jpg` | Median fatigue life by method |
+| Figure 6 | `tableau/T.Figure 6.jpg` | Adjusted fatigue-life ratios |
+| Figure 7 | `tableau/T.Figure 7.jpg` | Experimental-condition overlap |
 
 The Tableau filenames follow the proposed naming scheme. Confirm that each image is saved under the matching filename before publishing. The Tableau images are alternate presentations of the same analytical results, not seven additional independent analyses.
 
