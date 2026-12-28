@@ -50,6 +50,7 @@ Do not overwrite the original workbook. Restore it from the Zenodo record if nec
 ## 4. Repository structure
 
 ```text
+
 Superalloy_Fatigue_Analysis/
 │
 ├── README.md
@@ -85,7 +86,13 @@ Superalloy_Fatigue_Analysis/
 │   └── tables/
 │
 ├── tableau/
-│   └── Seven Tableau visualizations
+│   ├── T.Figure 1.jpg
+│   ├── T.Figure 2.jpg
+│   ├── T.Figure 3.jpg
+│   ├── T.Figure 4.jpg
+│   ├── T.Figure 5.jpg
+│   ├── T.Figure 6.jpg
+│   └── T.Figure 7.jpg
 │
 ├── exercises/
 │   ├── Exercise_01.pdf
